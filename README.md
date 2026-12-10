@@ -1,7 +1,5 @@
 # Ex.No. 7 – Develop a Prompt-Based Personal Productivity Application
 
-**Date:** 05/11/2026
-
 **Name:** Mithik jain G
 
 
